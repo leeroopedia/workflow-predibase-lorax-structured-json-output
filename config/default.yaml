@@ -1,0 +1,24 @@
+# LoRAX Structured JSON Output - Default Configuration
+
+# LoRAX server connection
+server:
+  base_url: "http://localhost:3000"
+  timeout: 120
+
+# Generation parameters
+generation:
+  max_new_tokens: 512
+  temperature: null       # null = greedy decoding
+  do_sample: false
+  top_p: null
+  top_k: null
+  repetition_penalty: 1.0
+
+# Optional adapter configuration
+adapter:
+  adapter_id: null        # e.g., "my-org/my-lora-adapter"
+  adapter_source: "hub"   # one of: hub, local, s3, pbase
+
+# Response format
+response_format:
+  type: "json_object"     # "json_object" for structured JSON output
